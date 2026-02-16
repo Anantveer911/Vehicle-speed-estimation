@@ -1,0 +1,37 @@
+{
+  "detection": {
+    "model_path": "./models/VisDrone_YOLO_x2.pt",
+    "total_frames": 100,
+    "total_detections": 2997,
+    "avg_detections_per_frame": 29.97,
+    "avg_fps": 7.093049704063359,
+    "avg_inference_time_ms": 140.98308086395264,
+    "min_inference_time_ms": 116.14394187927246,
+    "max_inference_time_ms": 273.80824089050293,
+    "avg_confidence": 0.6559660618488973,
+    "min_confidence": 0.2516320049762726,
+    "max_confidence": 0.926665723323822,
+    "class_distribution": {
+      "car": 2627,
+      "bus": 100,
+      "van": 224,
+      "truck": 46
+    }
+  },
+  "tracking": {
+    "unique_tracks": 52,
+    "avg_track_length": 52.32692307692308,
+    "avg_track_duration_seconds": 1.7641025641025638,
+    "max_track_length": 100,
+    "min_track_length": 1
+  },
+  "counting": {
+    "total_vehicles_counted": 6,
+    "in_count": 4,
+    "out_count": 2,
+    "avg_speed_kmh": 52.627507163323784,
+    "max_speed_kmh": 136.0,
+    "min_speed_kmh": 1.0,
+    "speed_measurements": 2094
+  }
+}

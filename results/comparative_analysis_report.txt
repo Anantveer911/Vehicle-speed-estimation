@@ -1,0 +1,84 @@
+================================================================================
+COMPARATIVE MODEL ANALYSIS REPORT
+================================================================================
+
+
+================================================================================
+MODEL: VisDrone_YOLO_x2
+================================================================================
+
+DETECTION METRICS:
+  Total Frames Processed: 100
+  Total Detections: 2997
+  Avg Detections per Frame: 29.97
+  Average FPS: 7.09
+  Avg Inference Time: 140.98 ms
+  Min Inference Time: 116.14 ms
+  Max Inference Time: 273.81 ms
+  Average Confidence: 0.656
+  Confidence Range: [0.252, 0.927]
+
+TRACKING METRICS:
+  Unique Tracks: 52
+  Avg Track Length: 52.33 frames
+  Avg Track Duration: 1.76 seconds
+  Max Track Length: 100 frames
+  Min Track Length: 1 frames
+
+COUNTING & SPEED METRICS:
+  Total Vehicles Counted: 6
+  In Count: 4
+  Out Count: 2
+  Average Speed: 52.63 km/h
+  Speed Range: [1.00, 136.00] km/h
+  Speed Measurements: 2094
+
+CLASS DISTRIBUTION:
+  car: 2627
+  van: 224
+  bus: 100
+  truck: 46
+
+================================================================================
+MODEL: yolov8n
+================================================================================
+
+DETECTION METRICS:
+  Total Frames Processed: 100
+  Total Detections: 1325
+  Avg Detections per Frame: 13.25
+  Average FPS: 12.79
+  Avg Inference Time: 78.20 ms
+  Min Inference Time: 41.08 ms
+  Max Inference Time: 2946.03 ms
+  Average Confidence: 0.614
+  Confidence Range: [0.251, 0.906]
+
+TRACKING METRICS:
+  Unique Tracks: 23
+  Avg Track Length: 52.78 frames
+  Avg Track Duration: 1.81 seconds
+  Max Track Length: 100 frames
+  Min Track Length: 1 frames
+
+COUNTING & SPEED METRICS:
+  Total Vehicles Counted: 6
+  In Count: 4
+  Out Count: 2
+  Average Speed: 43.12 km/h
+  Speed Range: [1.00, 140.00] km/h
+  Speed Measurements: 936
+
+CLASS DISTRIBUTION:
+  car: 984
+  bus: 128
+  truck: 113
+  train: 100
+
+================================================================================
+BEST MODEL SELECTION:
+================================================================================
+
+Best FPS: yolov8n (12.79 FPS)
+Most Detections: VisDrone_YOLO_x2 (2997 detections)
+Most Tracks: VisDrone_YOLO_x2 (52 tracks)
